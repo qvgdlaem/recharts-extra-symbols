@@ -1,8 +1,12 @@
 # recharts-extra-symbols
 
-33 additional SVG pip shapes for [Recharts](https://recharts.org) scatter plots and multi-series line charts. Drop-in replacements for the 7 built-in Recharts symbols, with visual-weight compensation so every shape reads at the same perceptual size.
+33 additional SVG pip shapes for [Recharts](https://recharts.org) scatter plots and multi-series line charts. Drop-in additions to the 7 built-in Recharts symbols, with visual-weight compensation so every shape reads at the same perceptual size.
 
 Recharts ships with 7 built-in symbols (`circle`, `cross`, `diamond`, `square`, `star`, `triangle`, `wye`). That's not enough for dense multi-series charts. This package adds 33 more — geometric primitives, organic shapes, stars, asterisks, snowflakes, flowers, and compound multi-path shapes — all normalised to the same visual weight as the native set.
+
+![Filled pips — all 40 shapes (7 native + 33 sc-*) in filled variant](assets/FilledPips.png)
+
+![Outline pips — all 40 shapes in outline variant](assets/OutlinePips.png)
 
 ## Install
 
@@ -151,3 +155,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for the full Figma → SVG → extent →
 ## License
 
 MIT
+
+---
+
+Made with love for [Salary Confidential](https://www.salaryconfidential.com), where we use a lot of charts.
