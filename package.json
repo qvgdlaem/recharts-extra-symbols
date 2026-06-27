@@ -1,0 +1,45 @@
+{
+  "name": "recharts-extra-symbols",
+  "version": "0.1.0",
+  "description": "33 additional SVG pip shapes for Recharts scatter plots and multi-series line charts",
+  "license": "MIT",
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm,cjs --dts --clean",
+    "dev": "tsup src/index.ts --format esm,cjs --dts --watch"
+  },
+  "keywords": [
+    "recharts",
+    "symbols",
+    "scatter",
+    "chart",
+    "svg",
+    "react",
+    "data-visualization",
+    "pip",
+    "markers"
+  ],
+  "peerDependencies": {
+    "react": ">=17",
+    "recharts": ">=2"
+  },
+  "devDependencies": {
+    "@types/react": "^18",
+    "tsup": "^8",
+    "typescript": "^5"
+  }
+}
